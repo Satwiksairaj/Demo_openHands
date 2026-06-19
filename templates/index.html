@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+{% block content %}
+<h1>Recent Posts</h1>
+<ul class="list-group">
+  {% for post in posts %}
+  <li class="list-group-item">
+    <h5>{{ post.title }}</h5>
+    <p>{{ post.body }}</p>
+    <small>By {{ post.author.username }} on {{ post.created_at.strftime('%Y-%m-%d') }}</small>
+  </li>
+  {% else %}
+  <li class="list-group-item">No posts available.</li>
+  {% endfor %}
+</ul>
+{% endblock %}
