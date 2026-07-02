@@ -12,3 +12,5 @@
 - Build/Test command: "D:\autonomous-dev-agent\.venv\Scripts\python.exe" -m pytest tests/test_calculator.py -v --tb=short -x --rootdir=. --confcutdir=. -p no:flask
 - Build/Test command: "d:\autonomous-dev-agent\.venv\Scripts\python.exe" -m pytest -q
 - Build/Test command: npm install --legacy-peer-deps && npx jest --passWithNoTests
+- Execute discovered test command: npm test
+- Build/Test command: npm test

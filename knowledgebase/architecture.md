@@ -10,3 +10,5 @@
 - Modules impacted: Core, API, Authentication, RepositoryMemory
 - Modules impacted: Core, API, RepositoryMemory
 - integration: Next.js
+- Modules impacted: app, Core, API, Authentication, RepositoryMemory
+- integration: Express
