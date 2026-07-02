@@ -1,13 +1,51 @@
 {
-  "name": "project",
-  "version": "1.0.0",
-  "private": true,
+  "name": "fibonacci-express", 
+  "version": "1.1.0", 
+  "private": false,
+  "main": "app.js",
+  "description": "An Express.js application with a Fibonacci calculation endpoint.",
+  "keywords": ["express", "fibonacci", "api"],
+  "author": "OpenAI",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/openai/fibonacci-express.git"
+  },
+  "bugs": {
+    "url": "https://github.com/openai/fibonacci-express/issues"
+  },
+  "homepage": "https://github.com/openai/fibonacci-express#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "scripts": {
+    "start": "node app.js",
+    "test": "jest --passWithNoTests",
+    "lint": "eslint .",
+    "prettier": "prettier --write .",
+    "build": "babel src -d dist",
+    "deploy": "npm run build && npm publish",
+    "clean": "rimraf dist",
+    "prepare": "husky install",
+    "precommit": "lint-staged",
+    "postinstall": "npm run prepare",
+    "prepush": "npm test",
+    "postversion": "git push && git push --tags",
+    "prepublishOnly": "npm test && npm run lint",
+    "postpublish": "echo 'Publishing complete.'",
+    "pretest": "npm run lint",
+    "posttest": "echo 'Tests complete.'",
+    "prebuild": "npm run clean",
+    "postbuild": "echo 'Build complete.'",
+    "predeploy": "npm run build"
+  }, 
   "scripts": {
     "test": "jest --passWithNoTests"
   },
   "dependencies": {
     "express": "^4.18.2"
   },
+  "type": "module",
   "devDependencies": {
     "jest": "^29.0.0",
     "supertest": "^6.3.3"
