@@ -1,0 +1,7 @@
+*.pyc
+.agent/
+.pytest_cache/
+__pycache__/
+build/
+dist/
+node_modules/
