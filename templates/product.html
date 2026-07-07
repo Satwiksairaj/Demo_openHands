@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Detail</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        .header {
+            background-color: #333;
+            color: #fff;
+            padding: 10px 0;
+            text-align: center;
+        }
+        .container {
+            width: 80%;
+            margin: 20px auto;
+            overflow: hidden;
+        }
+        .product-detail {
+            background: #fff;
+            margin: 20px 0;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .product-detail h2 {
+            margin: 0;
+            padding: 0;
+            font-size: 28px;
+        }
+        .product-detail p {
+            color: #666;
+        }
+        .product-detail .price {
+            font-size: 24px;
+            color: #333;
+            margin: 10px 0;
+        }
+        .product-detail .actions {
+            margin-top: 20px;
+        }
+        .product-detail .actions button {
+            padding: 10px 20px;
+            font-size: 16px;
+            color: #fff;
+            background-color: #333;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .product-detail .actions button:hover {
+            background-color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Product Detail</h1>
+    </div>
+    <div class="container">
+        <div class="product-detail">
+            <h2>Product Name</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia odio vitae vestibulum vestibulum.</p>
+            <div class="price">$999.99</div>
+            <div class="actions">
+                <button onclick="addToCart()">Add to Cart</button>
+                <button onclick="buyNow()">Buy Now</button>
+            </div>
+        </div>
+    </div>
+    <script>
+        function addToCart() {
+            alert('Product added to cart!');
+        }
+
+        function buyNow() {
+            alert('Proceeding to checkout!');
+        }
+    </script>
+</body>
+</html>
