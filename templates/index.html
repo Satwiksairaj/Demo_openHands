@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+{% block content %}
+<div class="text-center mt-5">
+  <h1>Welcome to Note Taking App</h1>
+  <p class="lead">A simple app to manage your notes securely.</p>
+  <ul class="list-unstyled">
+    <li>Create, edit, and delete your personal notes.</li>
+    <li>Admin users can manage all notes.</li>
+    <li>Secure user authentication and role-based access.</li>
+  </ul>
+  <a href="{{ url_for('register') }}" class="btn btn-primary">Get Started</a>
+</div>
+{% endblock %}
